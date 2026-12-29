@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #eef4f3;
+    color: #263b39;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px max(24px, calc((100% - 1200px) / 2));
+    background-color: lightseagreen;
+}
+
+#logo {
+    font-size: 26px;
+    color: #102b29;
+    font-weight: bold;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 8px;
+}
+
+.menu-menu a {
+    text-decoration: none;
+    color: #102b29;
+    font-weight: bold;
+    padding: 10px 14px;
+}
+
+.menu-menu a:hover {
+     transition: 0.8s;
+     color: blue;
+}
+
+
+
+.formulir {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.8fr) minmax(0, 1.8fr);
+    gap: 28px;
+    width: min(1200px, calc(100% - 48px));
+    margin: 48px auto;
+    align-items: stretch;
+}
+
+.panel {
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(27, 74, 69, 0.08);
+}
+
+.panel-heading {
+    padding: 21px 28px;
+    background-color: lightseagreen;
+    color: #102b29;
+    font-family: Helvetica;
+    font-size: 25px;
+}
+
+.message-form {
+    display: grid;
+    gap: 22px;
+    padding: 32px 28px;
+}
+
+.form-field {
+    display: grid;
+    gap: 8px;
+}
+
+.form-field label {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 2px solid #d8e2e0;
+    border-radius: 12px;
+    color: #263b39;
+    font: inherit;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    border-color: lightseagreen;
+    outline: 3px solid rgba(32, 178, 170, 0.18);
+}
+
+.form-field textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.message-form button {
+    min-height: 52px;
+    margin-top: 2px;
+    border: 0;
+    border-radius: 12px;
+    background-color: lightseagreen;
+    color: #102b29;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.message-form button:hover {
+    background-color: #1aa49d;
+}
+
+.message-form button:focus-visible {
+    outline: 3px solid #102b29;
+    outline-offset: 3px;
+}
+
+.messages-list {
+    display: grid;
+    gap: 16px;
+    /* min-height: 300px; */
+    padding: 28px;
+}
+
+.empty-state {
+    align-self: center;
+    justify-self: center;
+    color: #71817f;
+}
+
+.message-card {
+    padding: 17px 19px;
+    border: 1px solid #dce8e6;
+    border-left: 5px solid lightseagreen;
+    border-radius: 10px;
+    background-color: #f8fbfa;
+}
+
+.message-card h3 {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.message-card p {
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+@media (max-width: 720px) {
+    .formulir {
+        grid-template-columns: 1fr;
+        margin: 28px auto;
+    }
+
+    .messages-list {
+        min-height: 180px;
+    }
+}
+
+@media (max-width: 420px) {
+    .container-1 {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px 20px;
+    }
+
+    .formulir {
+        width: calc(100% - 32px);
+        margin: 20px auto;
+    }
+
+    .panel-heading {
+        padding: 18px 20px;
+    }
+
+    .message-form,
+    .messages-list {
+        padding: 22px 20px;
+    }
+}
+
+a:hover {
+    color: blue;
+}

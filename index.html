@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pesan.css">
+    <title>Guest Book</title>
+</head>
+<body>
+    <header class="container-1">
+        <h1 id="logo">Guest Book</h1>
+        <nav class="menu-menu" aria-label="Main navigation">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="formulir">
+        <section class="panel compose-panel" aria-labelledby="leave-message-title">
+            <h2 class="panel-heading" id="leave-message-title">Leave Message</h2>
+            <form id="message-form" class="message-form">
+                <div class="form-field">
+                    <label for="full-name">Full Name</label>
+                    <input id="full-name" name="name" type="text" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message here" required></textarea>
+                </div>
+                <button type="submit">Submit Message</button>
+            </form>
+        </section>
+
+        <section class="panel messages-panel" aria-labelledby="new-messages-title">
+            <h2 class="panel-heading" id="new-messages-title">New Messages</h2>
+            <div id="messages-list" class="messages-list" aria-live="polite">
+                <p class="empty-state">Your messages will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="pesan.js"></script>
+</body>
+</html>
